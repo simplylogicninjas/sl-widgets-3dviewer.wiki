@@ -1,4 +1,4 @@
-# SL - 3D Viewer
+# Simplylogic - 3D Model Viewer
 
 ## 1\. Description
 
