@@ -1,5 +1,3 @@
-# Simplylogic - 3D Model Viewer
-
 ## 1\. Description
 
 Collection of Mendix widgets that allows to show any IFC or GLTF models. Combine the widgets with Mendix business logic to create various applications, for example maintenance or building information systems.
